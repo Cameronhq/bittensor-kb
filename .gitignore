@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+._*
+
+# Obsidian workspace / cache (keep config, exclude per-user state)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
